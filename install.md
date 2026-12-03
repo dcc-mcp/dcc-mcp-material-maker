@@ -4,9 +4,9 @@ This adapter wraps Material Maker's documented command-line exporter. Its
 Install SOP manages only a dedicated adapter configuration and receipt. It
 never installs, updates, patches, or removes Material Maker itself.
 
-The adapter wheel is not currently published to PyPI. Do not claim that
-`pip install dcc-mcp-material-maker` works until a release wheel is published
-and the DCC-MCP Core catalog contains its immutable URL and SHA-256 digest.
+The adapter wheel is published on [PyPI](https://pypi.org/project/dcc-mcp-material-maker/).
+Check the current Core catalog separately for an immutable URL and SHA-256 digest;
+follow the verified-wheel procedure below for this installation workflow.
 The canonical runbook URL is:
 
 ```text
@@ -47,8 +47,8 @@ the exact public loader and resource; the adapter carries no fallback copy.
 ## Agent quick path
 
 1. Obtain the exact wheel through an operator-approved channel and verify its
-   published SHA-256 before installing it. The absent PyPI/catalog release is
-   not permission to use an editable checkout or an unaudited download.
+   published SHA-256 before installing it. Do not substitute an editable checkout
+   or an unaudited download.
 2. Install the local wheel with the adapter interpreter:
 
    ```text
@@ -244,9 +244,8 @@ process output.
 
 ### Wheel or catalog unavailable
 
-The wheel is not published to PyPI and the Core catalog still needs an
-immutable install URL and SHA-256. Use only an operator-provided,
-digest-verified wheel until those release steps are complete.
+If the wheel or catalog entry cannot be reached, obtain an exact wheel from a
+trusted source and verify its published digest before installation.
 
 Real Material Maker acceptance remains unverified: CI uses deterministic
 native process helpers and synthetic `.ptex` fixtures, not the licensed host.
