@@ -88,7 +88,13 @@ Windows PowerShell:
 Get-FileHash .\dcc_mcp_material_maker-<version>-py3-none-any.whl -Algorithm SHA256
 ```
 
-macOS or Linux:
+macOS:
+
+```bash
+shasum -a 256 ./dcc_mcp_material_maker-<version>-py3-none-any.whl
+```
+
+Linux:
 
 ```bash
 sha256sum ./dcc_mcp_material_maker-<version>-py3-none-any.whl
