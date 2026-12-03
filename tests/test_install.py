@@ -297,7 +297,7 @@ def test_legacy_install_alias_is_deprecated_read_only_doctor(monkeypatch, tmp_pa
     }
 
 
-def test_install_runbook_teaches_wheel_lifecycle_without_claiming_unpublished_pypi():
+def test_install_runbook_teaches_verified_wheel_lifecycle():
     runbook = (ROOT / "install.md").read_text(encoding="utf-8")
 
     for heading in (
@@ -316,7 +316,7 @@ def test_install_runbook_teaches_wheel_lifecycle_without_claiming_unpublished_py
     assert "macOS" in runbook
     assert "Linux" in runbook
     assert "dcc_mcp_material_maker-<version>-py3-none-any.whl" in runbook
-    assert "not currently published to PyPI" in runbook
+    assert "published on [PyPI]" in runbook
     assert "does not download or cache Material Maker" in runbook
     assert (
         "https://raw.githubusercontent.com/dcc-mcp/dcc-mcp-material-maker/main/install.md"
