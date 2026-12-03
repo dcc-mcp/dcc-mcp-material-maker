@@ -53,7 +53,7 @@ PUBLISH_ATTESTATION_SUFFIX = ".publish.attestation"
 APPROVED_REQUIRES_PYTHON = ">=3.9"
 APPROVED_REQUIRES_DIST = frozenset(
     {
-        "dcc-mcp-core<1.0.0,>=0.20.14",
+        "dcc-mcp-core<1.0.0,>=0.22.2",
         "build>=1.2; extra == 'dev'",
         "jsonschema<5,>=4.17; extra == 'dev'",
         "pytest>=8; extra == 'dev'",

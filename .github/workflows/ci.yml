@@ -3,7 +3,7 @@ on:
   push:
   pull_request:
 env:
-  DCC_MCP_CORE_FLOOR: "0.20.14"
+  DCC_MCP_CORE_FLOOR: "0.22.2"
 jobs:
   test:
     runs-on: ${{ matrix.os }}

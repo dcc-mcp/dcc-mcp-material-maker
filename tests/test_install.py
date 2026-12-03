@@ -13,7 +13,7 @@ ROOT = Path(__file__).resolve().parents[1]
 
 
 def test_published_install_sop_core_floor_is_projected_everywhere():
-    expected = "0.20.14"
+    expected = "0.22.2"
     pyproject = (ROOT / "pyproject.toml").read_text(encoding="utf-8")
     readme = (ROOT / "README.md").read_text(encoding="utf-8")
     runbook = (ROOT / "install.md").read_text(encoding="utf-8")
@@ -56,7 +56,7 @@ def test_standard_doctor_json_reports_missing_executable_as_preflight_failure(tm
     }
     assert report["config"]["requested_executable"] == str(missing)
     assert report["runtime"]["python_executable"] == sys.executable
-    assert report["core"]["minimum_version"] == "0.20.14"
+    assert report["core"]["minimum_version"] == "0.22.2"
     assert report["host"]["minimum_version"] == "1.7.0"
 
 
@@ -131,7 +131,7 @@ def test_verify_success_reports_runtime_core_endpoint_and_config(monkeypatch, tm
     assert report["failure"] is None
     assert report["next_steps"] == []
     assert report["host"]["satisfies_minimum"] is True
-    assert report["core"]["minimum_version"] == "0.20.14"
+    assert report["core"]["minimum_version"] == "0.22.2"
     assert report["core"]["satisfies_minimum"] is True
     assert report["endpoint"] == {
         "kind": "native_cli",
@@ -155,7 +155,7 @@ def test_doctor_rejects_unsupported_core_before_claiming_usable(monkeypatch, tmp
             return {"ready": True, "engine": {"returncode": 0}}
 
     monkeypatch.setattr(install, "MaterialMakerCli", ReadyMaterialMakerCli)
-    monkeypatch.setattr(install.metadata, "version", lambda _name: "0.20.13")
+    monkeypatch.setattr(install.metadata, "version", lambda _name: "0.22.1")
 
     with pytest.raises(SystemExit) as raised:
         server.main(
@@ -358,7 +358,7 @@ def test_runbook_documents_standard_flags_and_current_release_boundaries():
     combined = (runbook + readme).lower()
     assert "carried compatibility" not in combined
     assert "core #2320" not in combined
-    assert "canonical resource published by `dcc-mcp-core` 0.20.14" in " ".join(runbook.split())
+    assert "canonical resource published by `dcc-mcp-core` 0.22.2" in " ".join(runbook.split())
     assert "real material maker acceptance remains unverified" in combined
 
 

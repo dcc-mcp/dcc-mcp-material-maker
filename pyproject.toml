@@ -11,7 +11,7 @@ requires-python = ">=3.9"
 license = { text = "MIT" }
 authors = [{ name = "loonghao", email = "hal.long@outlook.com" }]
 keywords = ["material-maker", "procedural-materials", "ptex", "mcp", "dcc", "automation"]
-dependencies = ["dcc-mcp-core>=0.20.14,<1.0.0"]
+dependencies = ["dcc-mcp-core>=0.22.2,<1.0.0"]
 
 [project.optional-dependencies]
 dev = [

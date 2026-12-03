@@ -54,7 +54,7 @@ contract. Use Material Maker itself when visible node editing is required.
 ## Requirements
 
 - Python 3.9 or newer
-- `dcc-mcp-core` 0.20.14 or newer
+- `dcc-mcp-core` 0.22.2 or newer
 - Material Maker 1.7.0 or newer for native export
 
 Follow [Installation](https://github.com/dcc-mcp/dcc-mcp-material-maker/blob/main/install.md) for the supported wheel lifecycle, three-platform

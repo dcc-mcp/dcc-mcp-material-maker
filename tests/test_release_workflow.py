@@ -13,7 +13,7 @@ import yaml
 ROOT = Path(__file__).resolve().parents[1]
 WORKFLOW = ROOT / ".github" / "workflows" / "release.yml"
 EXPECTED_WORKFLOW_SEMANTIC_SHA256 = (
-    "a61b56c47a6e430ce703ffafc83b83d91e3f594762e2c50d098ea2b0af45963f"
+    "9265fd3665ec13d052f9af5afdb87cde8bfc0beec524efaaa6440cc1917cfaf9"
 )
 
 PINNED_ACTIONS = {
