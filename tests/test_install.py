@@ -326,7 +326,10 @@ def test_install_runbook_teaches_verified_wheel_lifecycle():
 
 def test_readme_routes_installation_to_runbook_without_dead_pypi_command():
     readme = (ROOT / "README.md").read_text(encoding="utf-8")
-    assert "[Installation](install.md)" in readme
+    assert (
+        "[Installation](https://github.com/dcc-mcp/dcc-mcp-material-maker/blob/main/install.md)"
+        in readme
+    )
     assert "pip install dcc-mcp-material-maker" not in readme
 
 
