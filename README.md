@@ -57,7 +57,7 @@ contract. Use Material Maker itself when visible node editing is required.
 - `dcc-mcp-core` 0.20.14 or newer
 - Material Maker 1.7.0 or newer for native export
 
-Follow [Installation](install.md) for the supported wheel lifecycle, three-platform
+Follow [Installation](https://github.com/dcc-mcp/dcc-mcp-material-maker/blob/main/install.md) for the supported wheel lifecycle, three-platform
 configuration, JSON verification, upgrade, uninstall, and troubleshooting contract.
 The adapter wheel is published on [PyPI](https://pypi.org/project/dcc-mcp-material-maker/).
 The [Core catalog at `354f6fb`](https://github.com/dcc-mcp/dcc-mcp-core/blob/354f6fb3d2afc7b88e86d30457ccdef9c1870b04/dcc-mcp-catalog.yml)
@@ -97,7 +97,7 @@ executable variable is omitted.
   export artifacts as not ready;
 - never overwrites an existing export directory.
 
-See [Architecture](docs/architecture.md) for trust boundaries and configuration.
+See [Architecture](https://github.com/dcc-mcp/dcc-mcp-material-maker/blob/main/docs/architecture.md) for trust boundaries and configuration.
 
 ## Development
 
