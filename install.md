@@ -5,8 +5,9 @@ Install SOP manages only a dedicated adapter configuration and receipt. It
 never installs, updates, patches, or removes Material Maker itself.
 
 The adapter wheel is published on [PyPI](https://pypi.org/project/dcc-mcp-material-maker/).
-Check the current Core catalog separately for an immutable URL and SHA-256 digest;
-follow the verified-wheel procedure below for this installation workflow.
+The [Core catalog at `354f6fb`](https://github.com/dcc-mcp/dcc-mcp-core/blob/354f6fb3d2afc7b88e86d30457ccdef9c1870b04/dcc-mcp-catalog.yml)
+does not provide an install URL or SHA-256 for this adapter. Follow the
+verified-wheel procedure below and check the current catalog independently.
 The canonical runbook URL is:
 
 ```text
@@ -244,8 +245,8 @@ process output.
 
 ### Wheel or catalog unavailable
 
-If the wheel or catalog entry cannot be reached, obtain an exact wheel from a
-trusted source and verify its published digest before installation.
+If the wheel or a catalog entry with an install URL and digest is unavailable,
+obtain an exact wheel from a trusted source and verify its published digest before installation.
 
 Real Material Maker acceptance remains unverified: CI uses deterministic
 native process helpers and synthetic `.ptex` fixtures, not the licensed host.

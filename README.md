@@ -60,7 +60,8 @@ contract. Use Material Maker itself when visible node editing is required.
 Follow [Installation](install.md) for the supported wheel lifecycle, three-platform
 configuration, JSON verification, upgrade, uninstall, and troubleshooting contract.
 The adapter wheel is published on [PyPI](https://pypi.org/project/dcc-mcp-material-maker/).
-Check the current Core catalog separately for an immutable install URL and digest.
+The [Core catalog at `354f6fb`](https://github.com/dcc-mcp/dcc-mcp-core/blob/354f6fb3d2afc7b88e86d30457ccdef9c1870b04/dcc-mcp-catalog.yml)
+does not yet include an install URL or digest for this adapter.
 
 After installing a trusted, digest-verified wheel, point the adapter at the official
 Material Maker executable, report its canonical product release, and choose a
