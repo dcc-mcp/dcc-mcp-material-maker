@@ -25,7 +25,7 @@ EXIT_ACQUIRE = 20
 EXIT_INSTALL = 30
 EXIT_VERIFY = 40
 EXIT_REQUIRES_RESTART = 50
-MIN_CORE_VERSION = "0.20.14"
+MIN_CORE_VERSION = "0.22.2"
 MIN_MATERIAL_MAKER_VERSION = "1.7.0"
 
 _VERSION_COMPONENT = r"(?:0|[1-9][0-9]{0,5})"
@@ -595,7 +595,7 @@ def _preflight_config(
                     "upgrade_dcc_mcp_core",
                     "Install a supported dcc-mcp-core release.",
                     "This adapter requires the documented Core floor.",
-                    [sys.executable, "-m", "pip", "install", "dcc-mcp-core==0.20.14"],
+                    [sys.executable, "-m", "pip", "install", "dcc-mcp-core==0.22.2"],
                 )
             ],
         )

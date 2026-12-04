@@ -17,7 +17,7 @@ from dcc_mcp_material_maker import install, server
 SCHEMA_PATH = (
     Path(core_install_sop.__file__).resolve().parent.parent
     / "schemas"
-    / "adapter-install-sop-v1.schema.json"
+    / "adapter-install-sop-v2.schema.json"
 )
 
 
@@ -590,11 +590,11 @@ def test_uninstall_rejects_unowned_empty_directory_without_removing_anything(
 
 def test_schema_matches_published_core_contract():
     schema = _schema()
-    assert schema["$id"] == "https://dcc-mcp.github.io/schemas/adapter-install-sop-v1.schema.json"
+    assert schema["$id"] == "https://dcc-mcp.github.io/schemas/adapter-install-sop-v2.schema.json"
     assert install._sha256_file(SCHEMA_PATH) == (
-        "3ca25788439917b4d4c0617230a762f9797756b5b54f45c8c4149f975b90f904"
+        "daa5840e07c956d7c9269e5709d6993a3988b905f986c06e7c4c02f5023e9422"
     )
-    assert SCHEMA_PATH.stat().st_size == 4261
+    assert SCHEMA_PATH.stat().st_size == 4899
 
 
 def test_install_sop_schema_comes_only_from_published_core():
@@ -602,17 +602,17 @@ def test_install_sop_schema_comes_only_from_published_core():
     published_path = (
         Path(core_install_sop.__file__).resolve().parent.parent
         / "schemas"
-        / "adapter-install-sop-v1.schema.json"
+        / "adapter-install-sop-v2.schema.json"
     )
     raw = published_path.read_bytes()
 
-    assert len(raw) == 4261
+    assert len(raw) == 4899
     assert hashlib.sha256(raw).hexdigest() == (
-        "3ca25788439917b4d4c0617230a762f9797756b5b54f45c8c4149f975b90f904"
+        "daa5840e07c956d7c9269e5709d6993a3988b905f986c06e7c4c02f5023e9422"
     )
     assert load_install_sop_schema() == json.loads(raw)
     assert not (
-        root / "src" / "dcc_mcp_material_maker" / "schemas" / "adapter-install-sop-v1.schema.json"
+        root / "src" / "dcc_mcp_material_maker" / "schemas" / "adapter-install-sop-v2.schema.json"
     ).exists()
     assert "src/dcc_mcp_material_maker/schemas/**" not in (root / "pyproject.toml").read_text(
         encoding="utf-8"

@@ -45,7 +45,7 @@ ARTIFACT_ID = 987
 ARTIFACT_DIGEST = "a" * 64
 RUN_ID = 2468
 APPROVED_REQUIRES_DIST = (
-    "dcc-mcp-core<1.0.0,>=0.20.14",
+    "dcc-mcp-core<1.0.0,>=0.22.2",
     "build>=1.2; extra == 'dev'",
     "jsonschema<5,>=4.17; extra == 'dev'",
     "pytest>=8; extra == 'dev'",
@@ -515,7 +515,7 @@ def test_manifest_binds_exact_wheel_and_sdist_bytes(tmp_path) -> None:
         (">=3.9", APPROVED_REQUIRES_DIST[:-1]),
         (
             ">=3.9",
-            ("dcc-mcp-core>=0.20.14",) + APPROVED_REQUIRES_DIST[1:],
+            ("dcc-mcp-core>=0.22.2",) + APPROVED_REQUIRES_DIST[1:],
         ),
         (
             ">=3.9",

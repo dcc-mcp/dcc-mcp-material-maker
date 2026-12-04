@@ -72,11 +72,11 @@ def main() -> None:
     schema_path = (
         Path(core_install_sop.__file__).resolve().parent.parent
         / "schemas"
-        / "adapter-install-sop-v1.schema.json"
+        / "adapter-install-sop-v2.schema.json"
     )
     raw_schema = schema_path.read_bytes()
-    if len(raw_schema) != 4261 or hashlib.sha256(raw_schema).hexdigest() != (
-        "3ca25788439917b4d4c0617230a762f9797756b5b54f45c8c4149f975b90f904"
+    if len(raw_schema) != 4899 or hashlib.sha256(raw_schema).hexdigest() != (
+        "daa5840e07c956d7c9269e5709d6993a3988b905f986c06e7c4c02f5023e9422"
     ):
         raise RuntimeError("unexpected published Core Install SOP schema")
 
@@ -92,7 +92,7 @@ def main() -> None:
                 "-m",
                 "pip",
                 "install",
-                "dcc-mcp-core==0.20.14",
+                "dcc-mcp-core==0.22.2",
                 "jsonschema>=4.17,<5",
                 str(wheels[0]),
             ],
@@ -109,10 +109,10 @@ def main() -> None:
                     "from dcc_mcp_material_maker import install; "
                     "d=importlib.metadata.distribution('dcc-mcp-material-maker'); "
                     "files={str(p).replace('\\\\','/') for p in (d.files or ())}; "
-                    "assert not any(p.endswith('schemas/adapter-install-sop-v1.schema.json') "
+                    "assert not any(p.endswith('schemas/adapter-install-sop-v2.schema.json') "
                     "for p in files); "
                     "assert not (Path(install.__file__).resolve().parent/'schemas').exists(); "
-                    "assert install.MIN_CORE_VERSION == '0.20.14'"
+                    "assert install.MIN_CORE_VERSION == '0.22.2'"
                 ),
             ],
             cwd=root,
