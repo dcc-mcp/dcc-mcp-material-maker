@@ -51,6 +51,45 @@ Re-run the generator after changing the catalog.
 Interactive graph authoring is intentionally outside this adapter's typed
 contract. Use Material Maker itself when visible node editing is required.
 
+## Install and enable
+
+Install or update the official `dccmcp` CLI first. It is the standard control
+plane for DCC-MCP adapters and skills; `dcc-mcp` remains the compatibility CLI
+name for existing automation. Do not use a hand-written gateway configuration
+as the primary installation path.
+
+Linux and macOS:
+
+```bash
+curl -fL https://raw.githubusercontent.com/dcc-mcp/dcc-mcp-cli/main/scripts/install-cli.sh -o install-cli.sh
+cat install-cli.sh
+sh ./install-cli.sh
+```
+
+Windows PowerShell:
+
+```powershell
+Invoke-WebRequest https://raw.githubusercontent.com/dcc-mcp/dcc-mcp-cli/main/scripts/install-cli.ps1 -OutFile .\install-cli.ps1
+Get-Content -Raw .\install-cli.ps1
+& .\install-cli.ps1
+```
+
+Then install the adapter wheel, start its standalone server, and confirm the
+CLI can discover the Material Maker skills:
+
+```bash
+python -m pip install "dcc-mcp-material-maker"
+dcc-mcp-material-maker
+dccmcp doctor
+dccmcp wait-ready --dcc-type material_maker
+dccmcp search --dcc-type material_maker --query "validate Material Maker project"
+```
+
+Use `dcc-mcp` in place of `dccmcp` only when maintaining an existing script.
+The adapter itself runs without the Material Maker GUI; see
+[Installation](https://github.com/dcc-mcp/dcc-mcp-material-maker/blob/main/install.md)
+for the digest-verified wheel lifecycle and native exporter configuration.
+
 ## Requirements
 
 - Python 3.9 or newer
