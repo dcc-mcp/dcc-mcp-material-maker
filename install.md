@@ -1,4 +1,9 @@
-# Install DCC-MCP Material Maker
+# Install DCC Buddy for Material Maker
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="docs/images/dcc-buddy-material-maker-icon-dark.svg">
+  <img align="right" src="docs/images/dcc-buddy-material-maker-icon.svg" width="32" height="32" alt="">
+</picture>
 
 This adapter wraps Material Maker's documented command-line exporter. Its
 Install SOP manages only a dedicated adapter configuration and receipt. It
@@ -36,7 +41,7 @@ local, prefixed, whitespace-padded, and oversized version strings fail closed.
 | Windows | Python 3.9+ and official Material Maker 1.7.0+ executable |
 | macOS | Python 3.9+ and official Material Maker 1.7.0+ executable |
 | Linux | Python 3.9+ and official Material Maker 1.7.0+ executable |
-| DCC-MCP Core | `>=0.22.2,<1.0.0` |
+| DCC Buddy Core | `>=0.22.2,<1.0.0` |
 
 Material Maker stays user- or OS-package-manager-owned. The adapter does not download or cache Material Maker, scrape a latest release, accept an unpinned
 artifact, execute arbitrary scripts, or fall back to UI automation.

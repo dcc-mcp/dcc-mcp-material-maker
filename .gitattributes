@@ -1,1 +1,7 @@
 src/dcc_mcp_material_maker/schemas/*.schema.json text eol=lf
+
+# Keep the reviewed adapter SVG bytes stable across checkouts.
+/docs/images/dcc-mcp-material-maker.svg text eol=lf
+/docs/images/dcc-mcp-material-maker-dark.svg text eol=lf
+/docs/images/dcc-buddy-material-maker-icon.svg text eol=lf
+/docs/images/dcc-buddy-material-maker-icon-dark.svg text eol=lf
