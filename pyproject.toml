@@ -5,7 +5,7 @@ build-backend = "hatchling.build"
 [project]
 name = "dcc-mcp-material-maker"
 version = "0.4.1"
-description = "Typed Material Maker project inspection and export for DCC-MCP"
+description = "DCC Buddy for Material Maker — Inspect projects and export materials through MCP"
 readme = "README.md"
 requires-python = ">=3.9"
 license = { text = "MIT" }

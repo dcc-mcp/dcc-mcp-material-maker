@@ -1,0 +1,31 @@
+{
+  "product": "DCC Buddy",
+  "host": "material-maker",
+  "source": "dcc-mcp/artwork",
+  "revision": "93d5f7b55ddb6877c1e3857d3e64252e6b17d667",
+  "version": "0.2.0-rc.1",
+  "manifest": "studio/adapters/manifest.json",
+  "manifestSha256": "29e3a18cd433cdf2c53e8a2fc39cbd134d61b2cbda1989c59490e35a804f4e74",
+  "assets": [
+    {
+      "path": "docs/images/dcc-mcp-material-maker.svg",
+      "source": "studio/adapters/material-maker/lockup-light.svg",
+      "sha256": "e5912da7b46fab7424e09a9fc0ff6c2e5dd6484f8fbfa1d63f98834f6c86b399"
+    },
+    {
+      "path": "docs/images/dcc-mcp-material-maker-dark.svg",
+      "source": "studio/adapters/material-maker/lockup-dark.svg",
+      "sha256": "bc3a0472c4cd59e16728b84fe340bb615e2a1b1ff93c8bd0b2ee3526bd61598b"
+    },
+    {
+      "path": "docs/images/dcc-buddy-material-maker-icon.svg",
+      "source": "studio/adapters/material-maker/icon-light.svg",
+      "sha256": "5ebd241c8c0a9d82f6b05b7d326dbd5a0a698edd7e33fba271d8dbfc4a922e71"
+    },
+    {
+      "path": "docs/images/dcc-buddy-material-maker-icon-dark.svg",
+      "source": "studio/adapters/material-maker/icon-dark.svg",
+      "sha256": "bdd0de60a4f3fab3f08282c5cf33a06b68330bda89815f1c33146a59fc999021"
+    }
+  ]
+}

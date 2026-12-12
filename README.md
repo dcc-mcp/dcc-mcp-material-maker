@@ -1,14 +1,13 @@
-# dcc-mcp-material-maker
+# DCC Buddy for Material Maker
 
 <p align="center">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="docs/images/dcc-mcp-material-maker-dark.svg">
-    <source media="(prefers-color-scheme: light)" srcset="docs/images/dcc-mcp-material-maker.svg">
-    <img src="docs/images/dcc-mcp-material-maker.svg" alt="DCC-MCP · MATERIAL MAKER" width="600">
+    <img src="docs/images/dcc-mcp-material-maker.svg" alt="DCC Buddy for Material Maker" width="600">
   </picture>
 </p>
 
-Typed, workspace-bounded Material Maker automation for DCC-MCP.
+Typed, workspace-bounded Material Maker automation for DCC Buddy.
 
 ![Material Maker and game-material workflow](docs/images/material-maker-showcase.webp)
 
@@ -21,14 +20,14 @@ in-process plug-in, loopback bridge, arbitrary GDScript, shader, or shell input.
 
 <!-- dcc-mcp-coverage-pointer:start -->
 <!-- Generated from dcc-mcp-catalog.yml by scripts/generate_adapter_pointer.py in dcc-mcp/dcc-mcp-core. Do not edit by hand. -->
-## Part of the DCC-MCP host matrix
+## Part of the DCC Buddy host matrix
 
 **dcc-mcp-material-maker** — Material Maker adapter for typed bounded .ptex inspection,
 validation, and native export.
 
-It is one of **49 host adapters** in the DCC-MCP catalog. Every adapter speaks the same
-MCP protocol and builds on the same core runtime contract; each one exposes the tools
-its own host needs on top of that.
+It is one of **49 host adapters** in the DCC Buddy catalog. Every adapter speaks the
+same MCP protocol and builds on the same core runtime contract; each one exposes the
+tools its own host needs on top of that.
 
 - [All host adapters and install metadata](https://dcc-mcp.github.io/ecosystem)
 - [Host matrix on the core README](https://github.com/dcc-mcp/dcc-mcp-core#readme)
@@ -54,7 +53,7 @@ contract. Use Material Maker itself when visible node editing is required.
 ## Install and enable
 
 Install or update the official `dccmcp` CLI first. It is the standard control
-plane for DCC-MCP adapters and skills; `dcc-mcp` remains the compatibility CLI
+plane for DCC Buddy adapters and skills; `dcc-mcp` remains the compatibility CLI
 name for existing automation. Do not use a hand-written gateway configuration
 as the primary installation path.
 
