@@ -287,9 +287,7 @@ def assert_release_workflow_contract(document: dict[str, Any]) -> None:
     }
     assert "${{ secrets." not in "\n".join(all_text)
     serialized = "\n".join(all_text) + str(document)
-    assert re.findall(r"\$\{\{\s*secrets\.([A-Za-z0-9_]+)", serialized) == [
-        "PERSONAL_ACCESS_TOKEN"
-    ]
+    assert re.findall(r"\$\{\{\s*secrets\.([A-Za-z0-9_]+)", serialized) == ["PERSONAL_ACCESS_TOKEN"]
 
     release_action = _single_action(release, "googleapis/release-please-action")
     assert release_action["with"] == {
