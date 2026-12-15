@@ -13,7 +13,7 @@ import yaml
 ROOT = Path(__file__).resolve().parents[1]
 WORKFLOW = ROOT / ".github" / "workflows" / "release.yml"
 EXPECTED_WORKFLOW_SEMANTIC_SHA256 = (
-    "9265fd3665ec13d052f9af5afdb87cde8bfc0beec524efaaa6440cc1917cfaf9"
+    "18cae925dedd07da329902b5521845f8337238e786f9ee3e10a2e55ae18d10f3"
 )
 
 PINNED_ACTIONS = {
@@ -285,12 +285,13 @@ def assert_release_workflow_contract(document: dict[str, Any]) -> None:
         "actions/download-artifact": 3,
         "pypa/gh-action-pypi-publish": 1,
     }
+    assert "${{ secrets." not in "\n".join(all_text)
     serialized = "\n".join(all_text) + str(document)
-    assert "${{ secrets." not in serialized
+    assert re.findall(r"\$\{\{\s*secrets\.([A-Za-z0-9_]+)", serialized) == ["PERSONAL_ACCESS_TOKEN"]
 
     release_action = _single_action(release, "googleapis/release-please-action")
     assert release_action["with"] == {
-        "token": "${{ github.token }}",
+        "token": "${{ secrets.PERSONAL_ACCESS_TOKEN || github.token }}",
         "config-file": "release-please-config.json",
         "manifest-file": ".release-please-manifest.json",
     }
